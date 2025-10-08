@@ -25,4 +25,4 @@ This project is an appointment booking system for a clinic, developed using Angu
 ## How to Run
 1. Clone the repository:
    ```bash
-   git clone https://github.com/zaidkarajeh/ClinicProjectAPI.git
+   git clone https://github.com/zaidkarajeh/ClinicAPI.git
