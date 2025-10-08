@@ -1,0 +1,75 @@
+.col-md-4.form-group input:hover {
+  border: 2px solid #1e3a8a; 
+  border-radius: 5px;         
+  padding: 8px 12px;
+  outline: none;
+  transition: border 0.3s;
+}
+.btn-primary{
+  margin-right: 50px;
+  color: #1e3a8a;
+  border: 1px solid #1e3a8a;
+  color: white;
+  background-color: #1e3a8a;
+  margin-left: 50px;
+  margin-bottom: 50px;
+
+}
+.btn-primary:hover{
+background-color: #2958d9;
+color: white;
+box-shadow: 0 0 10px rgba(2, 36, 72, 0.4); 
+
+}
+
+#date {
+ 
+  width: 152%
+}
+#department {
+ margin-left: 222px;
+  width: 152%
+}
+
+@media (min-width: 768px) and (max-width: 1024px) {
+#date {
+ 
+  width: 155%
+}
+#department {
+ margin-left: 120px;
+  width: 155%
+}
+
+}
+
+@media (max-width: 600px) {
+
+#date {
+ 
+  width: 100%
+}
+#department {
+ margin-left: 0px;
+  width: 100%
+}
+
+}
+
+.line-wrapper {
+  width: 100%;           
+  text-align: center;    
+}
+
+.centered-line {
+  display: inline-block; 
+  width: 50%;           
+  height: 5px;          
+  background: linear-gradient(to right, 
+              transparent 0%, 
+              #1e3a8a 50%, 
+              transparent 100%);
+  margin: 20px auto;  
+    margin-top: 150px;
+  
+}

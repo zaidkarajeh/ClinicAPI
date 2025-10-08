@@ -1,0 +1,6 @@
+@ClinucSun_HostAddress = http://localhost:5010
+
+GET {{ClinucSun_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

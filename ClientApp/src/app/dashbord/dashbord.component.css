@@ -1,0 +1,84 @@
+.navbar .nav-link {
+
+  cursor: pointer;
+  position: relative;
+  display: inline-block;
+}
+  
+.btn-outline-primary{
+  margin-right: 50px;
+  color: #1e3a8a;
+  border: 1px solid #1e3a8a;
+}
+.btn-outline-primary:hover{
+background-color: #1e3a8a;
+color: white;
+}
+
+.navbar-brand {
+  cursor: pointer; 
+}
+.navbar-nav .nav-link {
+  position: relative;
+  color: #000;
+  text-decoration: none;
+  padding-bottom: 5px;
+}
+
+.navbar-nav .nav-link:hover::after,
+.navbar-nav .nav-link.active::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  height: 3px; 
+  width: 100%;
+  background: linear-gradient(to right, transparent 0%, #1e3a8a 50%, transparent 100%);
+}
+@media (max-width: 600px) {
+  
+ .nav-link
+  {
+  position: relative;
+  display: inline-block; 
+
+  }
+ .navbar-nav .nav-link:hover::after,
+.navbar-nav .nav-link.active::after {
+  
+ content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  height: 3px; 
+  width: 100%;
+  background: linear-gradient(to right, transparent 0%, #1e3a8a 50%, transparent 100%)
+}
+
+
+}  
+  
+
+
+@media (min-width: 768px) and (max-width: 1024px) {
+  .nav-link
+  {
+  position: relative;
+  display: inline-block; 
+
+  }
+ .navbar-nav .nav-link:hover::after,
+.navbar-nav .nav-link.active::after {
+  
+ content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  height: 3px; 
+  width: 100%;
+  background: linear-gradient(to right, transparent 0%, #1e3a8a 50%, transparent 100%)
+}
+  
+}
+
+
